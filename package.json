@@ -1,6 +1,6 @@
 {
   "name": "thug2-thpg-level-converter",
-  "version": "1.1.43",
+  "version": "1.1.44",
   "private": true,
   "type": "module",
   "description": "THUG2 THPG Level Converter: Tony Hawk's Proving Ground (Xbox 360) levels converted to Tony Hawk's Underground 2's formats.",
@@ -25,9 +25,9 @@
     "test": "node --test \"**/*.test.ts\""
   },
   "dependencies": {
-    "thug2-level-converter-core": "git+https://git@github.com/CanuckAussieKev/thug2-level-converter-core.git#c90f64f6b096729636342bde93384035cfae7d96",
-    "thug2-thaw-level-converter": "git+https://git@github.com/CanuckAussieKev/thug2-thaw-level-converter.git#08f1deedd3c4891820283304f043c098a1642d00",
-    "thug2-thp8-level-converter": "git+https://git@github.com/CanuckAussieKev/thug2-thp8-level-converter.git#7dcb66a20e78a0ae67a6a05aced3ccb8fbeb3fab"
+    "thug2-level-converter-core": "git+https://git@github.com/CanuckAussieKev/thug2-level-converter-core.git#c4f2221ce7bfdc2f848f005fdf6ab4a02edd428a",
+    "thug2-thaw-level-converter": "git+https://git@github.com/CanuckAussieKev/thug2-thaw-level-converter.git#8808ce4d1795f7954b1f53c82c789e0c95575f30",
+    "thug2-thp8-level-converter": "git+https://git@github.com/CanuckAussieKev/thug2-thp8-level-converter.git#fa531abffd2c92da6be94119758f94c62394d76e"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
